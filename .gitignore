@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example

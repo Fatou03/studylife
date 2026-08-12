@@ -1,0 +1,57 @@
+{
+  "name": "studylife",
+  "version": "1.0.0",
+  "description": "Système de gestion complète de la vie étudiante",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000 --open=/index.html",
+    "build": "echo 'Application prête pour la production'",
+    "test": "echo 'Tests à implémenter'",
+    "lint": "echo 'Linting à implémenter'"
+  },
+  "keywords": [
+    "education",
+    "student",
+    "management",
+    "university",
+    "grades",
+    "courses",
+    "assignments",
+    "web-app",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": {
+    "name": "Équipe StudyLife",
+    "email": "contact@studylife.app"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/studylife.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/studylife/issues"
+  },
+  "homepage": "https://github.com/username/studylife#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "config": {
+    "port": 8000
+  }
+}
